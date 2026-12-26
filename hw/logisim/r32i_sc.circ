@@ -109,7 +109,7 @@
     <comp lib="0" loc="(180,660)" name="Pin">
       <a name="appearance" val="classic"/>
     </comp>
-    <comp lib="0" loc="(180,910)" name="Tunnel">
+    <comp lib="0" loc="(180,970)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="clk"/>
       <a name="labelfont" val="SansSerif bold 10"/>
@@ -177,7 +177,7 @@
       <a name="label" val="rst_n"/>
       <a name="labelfont" val="SansSerif bold 12"/>
     </comp>
-    <comp lib="0" loc="(560,1000)" name="Pin">
+    <comp lib="0" loc="(480,1000)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
       <a name="radix" val="16"/>
@@ -361,7 +361,7 @@
       <a name="labelloc" val="east"/>
       <a name="matrixcols" val="32"/>
     </comp>
-    <comp lib="9" loc="(713,1096)" name="Text">
+    <comp lib="9" loc="(638,1059)" name="Text">
       <a name="text">This counter keeps track of
 how many clock cycles have
 elapsed since the start of the
@@ -416,13 +416,11 @@ counter.</a>
     <wire from="(1160,280)" to="(1160,290)"/>
     <wire from="(180,610)" to="(260,610)"/>
     <wire from="(180,660)" to="(250,660)"/>
-    <wire from="(180,910)" to="(210,910)"/>
+    <wire from="(180,970)" to="(220,970)"/>
     <wire from="(190,240)" to="(190,260)"/>
     <wire from="(190,240)" to="(360,240)"/>
     <wire from="(190,260)" to="(200,260)"/>
     <wire from="(190,280)" to="(200,280)"/>
-    <wire from="(210,910)" to="(210,970)"/>
-    <wire from="(210,970)" to="(220,970)"/>
     <wire from="(240,270)" to="(250,270)"/>
     <wire from="(250,390)" to="(280,390)"/>
     <wire from="(270,270)" to="(270,300)"/>
@@ -435,7 +433,7 @@ counter.</a>
     <wire from="(360,300)" to="(370,300)"/>
     <wire from="(360,320)" to="(360,390)"/>
     <wire from="(360,320)" to="(370,320)"/>
-    <wire from="(450,1000)" to="(560,1000)"/>
+    <wire from="(450,1000)" to="(480,1000)"/>
     <wire from="(450,940)" to="(580,940)"/>
     <wire from="(500,520)" to="(500,900)"/>
     <wire from="(500,900)" to="(580,900)"/>
