@@ -2,7 +2,7 @@
 # Modified from
 # https://github.com/TheNetAdmin/Makefile-Templates/
 
-TARGET_NAME	 	:= 00_demo
+TARGET_NAME	 	:= 00_hello
 ROM_IMAGE_NAME 	:= rom.image
 RAM_IMAGE_NAME 	:= ram.image
 ROM_HEX_NAME 	:= rom.hex
@@ -19,10 +19,10 @@ ASM_PATH 	= ../../startup
 UTILS_PATH 	= ../../utils
 LINK_SCRIPT = ../../buildenv/linker/smallriscv_logi.ld
 
-SRC 	:= $(foreach x, $(SRC_PATH), $(wildcard $(addprefix $(x)/*,.c*)))
+SRC 	:= $(foreach x, $(SRC_PATH), $(wildcard $(addprefix $(x)/*,.c)))
 STU 	:= $(foreach x, $(ASM_PATH), $(wildcard $(addprefix $(x)/*,.S)))
 ASM 	:= $(STU)
-INC 	:= $(foreach x, $(INC_PATH), $(wildcard $(addprefix $(x)/*,.h*)))
+INC 	:= $(foreach x, $(INC_PATH), $(wildcard $(addprefix $(x)/*,.h)))
 ALL_SRC := $(SRC) $(ASM)
 OBJ 	:= $(addprefix $(OBJ_PATH)/, $(addsuffix .o, $(notdir $(basename $(ALL_SRC)))))
 

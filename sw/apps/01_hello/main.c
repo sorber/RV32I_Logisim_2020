@@ -1,14 +1,15 @@
 
 #include "main.h"
-// #include "dledbar.h"
 #include "dtty.h"
-#include <stdint.h>
 
 int main(void)
 {
-    while (1)
+    for (int i = 0; i < 5; i++)
     {
-        TTY_CHAR = '>';
-        tty_write("Hello\n");
+        char buffer[100];
+        buffer[0] = '0' + i;
+        buffer[1] = 0;
+        tty_write(buffer);
+        tty_write(": Hello \n");
     };
 }

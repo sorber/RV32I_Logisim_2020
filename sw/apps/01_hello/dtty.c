@@ -6,7 +6,7 @@ void tty_write(char *str)
     while (*str != '\0')
     {
         TTY_CHAR = (uint32_t)(*str);
-        //__asm__ volatile("nop");
+        __asm__ volatile("nop");
         str++;
     }
 }
